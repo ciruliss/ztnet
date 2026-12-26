@@ -32,6 +32,12 @@ sudo sh get-docker.sh
 - **ZeroTier**: Zerotier Docker service.
 - **ZTNET**: Main app, depends on both `postgres` and `zerotier`.
 
+:::info ZeroTier license
+
+Since version 1.16 the ZeroTier network controller has its own [source-available license](https://github.com/zerotier/ZeroTierOne/blob/1.16.2/nonfree/LICENSE.md). It is free for non-commercial use only. Use by companies, government bodies, non-profit organizations and charities counts as commercial and requires a license from ZeroTier. This is separate from ZTNET's own license.
+
+:::
+
 ### Setup
 
 :::warning IMPORTANT
@@ -72,7 +78,7 @@ services:
       - app-network
 
   zerotier:
-    image: zyclonite/zerotier:1.14.2
+    image: zyclonite/zerotier:1.16.2
     hostname: zerotier
     container_name: zerotier
     restart: unless-stopped

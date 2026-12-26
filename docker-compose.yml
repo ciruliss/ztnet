@@ -13,7 +13,8 @@ services:
       - app-network
 
   zerotier:
-    image: zyclonite/zerotier:1.14.2
+    # ZeroTier 1.16+ controller: free for non-commercial use only, see https://ztnet.network/installation/docker-compose
+    image: zyclonite/zerotier:1.16.2
     hostname: zerotier
     container_name: zerotier
     restart: unless-stopped
